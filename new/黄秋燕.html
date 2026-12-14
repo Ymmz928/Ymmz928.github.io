@@ -8,25 +8,17 @@
 <style>
   :root{
     --bg:#f0eff4;
-    --teal:#38c3c0;
+    --teal:#3dc0bb;
     --text:#333;
     --label:#999;
-    --line:#d9d9d9;
+    --line:#d7d7d7;
   }
   *{margin:0;padding:0;box-sizing:border-box;}
-  html{
-    -webkit-text-size-adjust:100%;
-    font-size:16px;
-  }
-  /* 版心按 420px 设计，窄屏等比缩放，保证换行和比例与参考页一致 */
-  @media (max-width:420px){
-    html{font-size:calc(100vw / 26.25);}
-  }
+  html{-webkit-text-size-adjust:100%;}
   body{
     background:var(--bg);
     color:var(--text);
-    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","HarmonyOS Sans SC",
-                "Source Han Sans SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","HarmonyOS Sans SC","Source Han Sans SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;
     -webkit-font-smoothing:antialiased;
   }
   a{text-decoration:none;color:inherit;}
@@ -41,79 +33,48 @@
   }
 
   /* 顶部标题栏 */
-  .nav{
-    position:relative;
-    flex:none;
-    height:3.03125rem;
-    background:#fff;
-  }
-  .nav h1{
-    position:absolute;
-    left:0;right:0;
-    top:1.2375rem;
-    font-size:1.6875rem;
-    line-height:1.9375rem;
-    font-weight:400;
-    text-align:center;
-  }
+  .nav{position:relative;flex:none;height:39px;background:#fff;}
+  .nav h1{font-size:15.5px;line-height:39px;font-weight:400;text-align:center;}
   .nav .ico{position:absolute;display:block;}
-  .nav .back{
-    left:2.1rem;
-    top:1.2375rem;
-    width:0.5625rem;
-    height:0.91875rem;
-    color:#c6c6c6;
-  }
-  .nav .home{
-    right:1.675rem;
-    top:1.025rem;
-    width:1.5rem;
-    height:1.3125rem;
-    color:#333;
-  }
+  .nav .back{left:24.8px;top:14px;width:6.2px;height:8.7px;color:#c6c6c6;}
+  .nav .home{right:20px;top:11.2px;width:14.5px;height:12.5px;color:#333;}
   .nav svg{display:block;width:100%;height:100%;}
-  .teal{
-    flex:none;
-    display:block;
-    height:0.21875rem;
-    background:var(--teal);
-  }
+  .teal{flex:none;display:block;height:3.3px;background:var(--teal);}
 
   /* 信息区 */
   .info{
     flex:none;
     background:#fff;
-    padding:0.6875rem 0 0.84375rem;
+    padding:8.4px 0 10.3px;
   }
   .row{
     display:flex;
-    padding-left:1.1875rem;
-    font-size:1.5rem;
-    line-height:3.03125rem;
+    padding-left:15px;
+    font-size:14px;
+    line-height:28.1px;
   }
   .row .k{
     flex:none;
-    width:5.5rem;
+    width:80px;
     color:var(--label);
   }
   .row .v{
     flex:1 1 auto;
     min-width:0;
-    padding-left:0.6875rem;
     color:var(--text);
     word-break:break-all;
   }
   .rule{
-    height:0.0625rem;
-    margin:0.84375rem 0 0.65625rem 1.1875rem;
+    height:1px;
+    margin:10.5px 0 8.7px 15px;
     background:var(--line);
   }
 
   /* 页脚 */
   .foot{
     margin-top:auto;
-    padding-bottom:1.1875rem;
-    font-size:1.5rem;
+    padding-bottom:12px;
+    font-size:14px;
     line-height:1.4;
     color:var(--label);
     text-align:center;
@@ -125,21 +86,21 @@
 <div class="page">
   <header class="nav">
     <a class="ico back" href="javascript:history.back()" aria-label="返回">
-      <svg viewBox="0 0 9 14.7" aria-hidden="true">
-        <path d="M7.8 1 L1.6 7.35 L7.8 13.7" fill="none" stroke="currentColor"
-              stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <svg viewBox="0 0 6.2 8.7" aria-hidden="true">
+        <path d="M5.1 0.6 L1.1 4.35 L5.1 8.1" fill="none" stroke="currentColor"
+              stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
     </a>
     <h1>职业病体检</h1>
     <a class="ico home" href="index.html" aria-label="首页">
       <svg viewBox="0 0 24 21" aria-hidden="true">
         <path d="M1.2 8.7 L12 1.2 L22.8 8.7" fill="none" stroke="currentColor"
-              stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
         <path d="M2.7 8.4 V16.2 a2.7 2.7 0 0 0 2.7 2.7 H18.6 a2.7 2.7 0 0 0 2.7-2.7 V8.4"
-              fill="none" stroke="currentColor" stroke-width="2"
+              fill="none" stroke="currentColor" stroke-width="2.4"
               stroke-linecap="round" stroke-linejoin="round"/>
         <path d="M8.7 18.9 V14.9 a3.3 3.3 0 0 1 6.6 0 V18.9"
-              fill="none" stroke="currentColor" stroke-width="2"
+              fill="none" stroke="currentColor" stroke-width="2.4"
               stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
     </a>
