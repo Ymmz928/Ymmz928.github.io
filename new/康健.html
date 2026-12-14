@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>职业病体检</title>
+<style>
+  :root{
+    --bg:#f0eff4;
+    --teal:#38c3c0;
+    --text:#333;
+    --label:#999;
+    --line:#d9d9d9;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{
+    -webkit-text-size-adjust:100%;
+    font-size:16px;
+  }
+  /* 版心按 420px 设计，窄屏等比缩放，保证换行和比例与参考页一致 */
+  @media (max-width:420px){
+    html{font-size:calc(100vw / 26.25);}
+  }
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","HarmonyOS Sans SC",
+                "Source Han Sans SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{text-decoration:none;color:inherit;}
+
+  .page{
+    width:100%;
+    max-width:420px;
+    min-height:100vh;
+    margin:0 auto;
+    display:flex;
+    flex-direction:column;
+  }
+
+  /* 顶部标题栏 */
+  .nav{
+    position:relative;
+    flex:none;
+    height:3.03125rem;
+    background:#fff;
+  }
+  .nav h1{
+    position:absolute;
+    left:0;right:0;
+    top:1.2375rem;
+    font-size:1.6875rem;
+    line-height:1.9375rem;
+    font-weight:400;
+    text-align:center;
+  }
+  .nav .ico{position:absolute;display:block;}
+  .nav .back{
+    left:2.1rem;
+    top:1.2375rem;
+    width:0.5625rem;
+    height:0.91875rem;
+    color:#c6c6c6;
+  }
+  .nav .home{
+    right:1.675rem;
+    top:1.025rem;
+    width:1.5rem;
+    height:1.3125rem;
+    color:#333;
+  }
+  .nav svg{display:block;width:100%;height:100%;}
+  .teal{
+    flex:none;
+    display:block;
+    height:0.21875rem;
+    background:var(--teal);
+  }
+
+  /* 信息区 */
+  .info{
+    flex:none;
+    background:#fff;
+    padding:0.6875rem 0 0.84375rem;
+  }
+  .row{
+    display:flex;
+    padding-left:1.1875rem;
+    font-size:1.5rem;
+    line-height:3.03125rem;
+  }
+  .row .k{
+    flex:none;
+    width:5.5rem;
+    color:var(--label);
+  }
+  .row .v{
+    flex:1 1 auto;
+    min-width:0;
+    padding-left:0.6875rem;
+    color:var(--text);
+    word-break:break-all;
+  }
+  .rule{
+    height:0.0625rem;
+    margin:0.84375rem 0 0.65625rem 1.1875rem;
+    background:var(--line);
+  }
+
+  /* 页脚 */
+  .foot{
+    margin-top:auto;
+    padding-bottom:1.1875rem;
+    font-size:1.5rem;
+    line-height:1.4;
+    color:var(--label);
+    text-align:center;
+    white-space:nowrap;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="nav">
+    <a class="ico back" href="javascript:history.back()" aria-label="返回">
+      <svg viewBox="0 0 9 14.7" aria-hidden="true">
+        <path d="M7.8 1 L1.6 7.35 L7.8 13.7" fill="none" stroke="currentColor"
+              stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+    <h1>职业病体检</h1>
+    <a class="ico home" href="index.html" aria-label="首页">
+      <svg viewBox="0 0 24 21" aria-hidden="true">
+        <path d="M1.2 8.7 L12 1.2 L22.8 8.7" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M2.7 8.4 V16.2 a2.7 2.7 0 0 0 2.7 2.7 H18.6 a2.7 2.7 0 0 0 2.7-2.7 V8.4"
+              fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M8.7 18.9 V14.9 a3.3 3.3 0 0 1 6.6 0 V18.9"
+              fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+  </header>
+  <span class="teal"></span>
+
+  <main class="info">
+    <div class="row"><span class="k">姓名：</span><span class="v">康健</span></div>
+    <div class="row"><span class="k">性别：</span><span class="v">男</span></div>
+    <div class="row"><span class="k">年龄：</span><span class="v">52</span></div>
+    <div class="row"><span class="k">体检编号：</span><span class="v">2610200121</span></div>
+    <div class="row"><span class="k">单位：</span><span class="v">天津世茂建筑工程有限公司</span></div>
+    <div class="rule"></div>
+    <div class="row"><span class="k">体检单位：</span><span class="v">天津滨海世纪医院</span></div>
+    <div class="row"><span class="k">体检日期：</span><span class="v">2026/10/20 7:38:23</span></div>
+  </main>
+
+  <p class="foot">平台支持 天津九创天成科技有限公司</p>
+</div>
+</body>
+</html>
